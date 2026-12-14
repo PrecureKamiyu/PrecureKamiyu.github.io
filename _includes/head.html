@@ -12,4 +12,23 @@
     <style>mjx-container[display="true"] { overflow-x: auto; padding: .25em 0; }</style>
     <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
   {% endif %}
+  {% if page.agda_code_font %}
+    <style>
+      @font-face {
+        font-family: JuliaMono;
+        src: url("{{ '/assets/fonts/juliamono/JuliaMono-Regular.woff2' | relative_url }}") format("woff2");
+        font-display: swap;
+      }
+      @font-face {
+        font-family: AgdaCJK;
+        src: local("Sarasa Mono SC"), local("SarasaMonoSC-Regular"), local("Noto Sans Mono CJK SC");
+        size-adjust: 120%;
+        unicode-range: U+3000-303F, U+4E00-9FFF, U+FF00-FFEF;
+      }
+      .post-content pre, .post-content code {
+        font-family: JuliaMono, AgdaCJK, monospace;
+        font-variant-ligatures: none;
+      }
+    </style>
+  {% endif %}
 </head>

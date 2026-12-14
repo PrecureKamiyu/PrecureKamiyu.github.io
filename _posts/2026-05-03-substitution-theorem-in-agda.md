@@ -1,5 +1,6 @@
 ---
 layout: post
+agda_code_font: true
 title: "Substitution Theorem in Agda with Explicit Substitution"
 author: "摩砂学"
 author_url: "https://www.zhihu.com/people/he-jie-ming-7"
