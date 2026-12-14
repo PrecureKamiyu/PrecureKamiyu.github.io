@@ -41,16 +41,16 @@ proposal 和自己所知道的 proposal 之间有冲突。所以 Phase1b 消息�
 Acceptor 接受的 proposal 的。
 
 可以看见逻辑非常清晰。但是不切实际，因为这样为了容忍
-![f](https://latex.codecogs.com/svg.image?f "f") 个错误，需要
+$$f$$ 个错误，需要
 
--   Replica: ![f+1](https://latex.codecogs.com/svg.image?f%2B1 "f+1")
+-   Replica: $$f+1$$
 -   Leader:
-    ![f + 1](https://latex.codecogs.com/svg.image?f%20%2B%201 "f + 1")
+    $$f + 1$$
 -   Acceptor:
-    ![2 f + 1](https://latex.codecogs.com/svg.image?2%20f%20%2B%201 "2 f + 1")
+    $$2 f + 1$$
 
 算下来就是
-![4 f + 1](https://latex.codecogs.com/svg.image?4%20f%20%2B%201 "4 f + 1")。
+$$4 f + 1$$。
 
 并且 Fail-stop 和 Reliable Channel 这两都是不切实际的。
 
